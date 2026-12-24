@@ -159,7 +159,7 @@ git commit -m "message" 提交更新并注释。
 git remote add origin <url> 添加远程仓库。
 git clone <url> 克隆远程仓库。
 git pull origin <branch> 拉取并合并远程分支。
-git push origin * 推送本地分支到远程，后续git push即可，-f可以强制同步历史。
+git push -u origin * 推送本地分支到远程，后续git push即可，-f可以强制同步历史。
 git log 基础日志。
 git reset 回退到指定版本。
 git reset --hard 强制回退到指定版本。
